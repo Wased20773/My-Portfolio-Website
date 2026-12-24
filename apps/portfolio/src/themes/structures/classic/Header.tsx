@@ -4,13 +4,12 @@ import RotatingTypewriter, {
 import { useTheme } from "@/themes/ThemeProvider";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { MdOutlineEmail } from "react-icons/md";
-import ModeSwitch from "./ModeSwitch";
 import Image from "next/image";
 import { useState } from "react";
 import Portrait from "../../../../public/personal/portrait.jpg";
 
 const phrases: RotatingTypewriterPhrase[] = [
-  { text: "Sofware Engineer", variant: "normal" },
+  { text: "Software Engineer", variant: "normal" },
   { text: "React Developer", variant: "highlight" },
   { text: "Full-Stack Developer", variant: "highlight" },
   { text: "UI Developer", variant: "underline" },
@@ -51,17 +50,14 @@ export default function Header() {
   }
 
   return (
-    <header className="mb-20 overflow-x-clip">
+    <>
       {/* Top Heading */}
-      <div className="relative z-10 flex justify-between items-center bg-topbar px-3 py-1">
-        {/* Left: mode switch (mobile only) */}
-        <ModeSwitch mode={mode} setMode={setMode} />
-
-        {/* Right: existing links */}
-        <ul
-          className="flex items-center flex-wrap gap-4"
-          aria-label="My Social links"
-        >
+      <nav
+        aria-label="My Social links"
+        className="sticky top-0 z-50 flex justify-between items-center bg-topbar px-3 py-1"
+      >
+        {/* Social Links */}
+        <ul className="flex items-center flex-wrap gap-4">
           {/* Maybe add a dropdown button to show all my social links below w-[400px]? */}
           <li>
             <a
@@ -93,128 +89,130 @@ export default function Header() {
           <li>
             <a className="flex gap-2" href="#">
               <MdOutlineEmail size={24} className="text-accent" />
-              <span className="text-topbar-ink">
+              <span className="hidden sm:block text-topbar-ink">
                 Bvazquez1745<span className="text-accent">@</span>gmail.com
               </span>
             </a>
           </li>
         </ul>
-      </div>
+      </nav>
 
-      {/* Introductory Heading */}
-      <div className="relative isolate max-w-[1000px] mx-auto mt-1">
-        {/* Stars: decoration only, fade out in light mode */}
-        <div className="relative h-24 sm:h-32">
-          <div
-            aria-hidden="true"
-            className={`pointer-events-none absolute inset-y-0 left-1/2 w-screen -translate-x-1/2 -z-10 motion-safe:transition-opacity motion-safe:duration-700 ${
-              mode === "dark" ? "opacity-100" : "opacity-0"
-            }`}
-          >
-            {stars.map((s, i) => (
-              <span
-                key={i}
-                style={
-                  {
-                    top: s.top,
-                    left: s.left,
-                    "--dur": `${s.dur}s`,
-                    "--delay": `${s.delay}s`,
-                  } as React.CSSProperties
-                }
-                className="absolute size-1 rounded-full bg-star shadow-[0_0_6px_var(--color-star)] motion-safe:animate-twinkle"
-              />
-            ))}
+      <header className="mb-20 overflow-x-clip">
+        {/* Introductory Heading */}
+        <div className="relative isolate max-w-[1000px] mx-auto mt-1">
+          {/* Stars: decoration only, fade out in light mode */}
+          <div className="relative h-24 sm:h-32">
+            <div
+              aria-hidden="true"
+              className={`pointer-events-none absolute inset-y-0 left-1/2 w-screen -translate-x-1/2 -z-10 motion-safe:transition-opacity motion-safe:duration-700 ${
+                mode === "dark" ? "opacity-100" : "opacity-0"
+              }`}
+            >
+              {stars.map((s, i) => (
+                <span
+                  key={i}
+                  style={
+                    {
+                      top: s.top,
+                      left: s.left,
+                      "--dur": `${s.dur}s`,
+                      "--delay": `${s.delay}s`,
+                    } as React.CSSProperties
+                  }
+                  className="absolute size-1 rounded-full bg-star shadow-[0_0_6px_var(--color-star)] motion-safe:animate-twinkle"
+                />
+              ))}
+            </div>
+
+            {/* Dark/Light UX button */}
+            <button
+              className="absolute top-2 right-5 z-10 size-20 sm:size-28 motion-safe:duration-500 motion-safe:transition-[scale] hover:scale-105 focus-visible:scale-105 ease-out"
+              type="button"
+              onClick={() => setMode(mode === "dark" ? "light" : "dark")}
+              aria-label={
+                mode === "dark" ? "Switch to light mode" : "Switch to dark mode"
+              }
+            >
+              {/* Wheel: any angle, so it goes in style (Tailwind can't make a class per value) */}
+              <div
+                style={{ rotate: `${turns * -180}deg` }}
+                className="pointer-events-none absolute inset-0 origin-[50%_250%] motion-safe:transition-[rotate] motion-safe:duration-700 ease-in-out"
+              >
+                {/* Moon: top of wheel */}
+                <div
+                  className={`absolute inset-0 motion-safe:transition-opacity motion-safe:duration-500 ${
+                    mode === "dark" ? "opacity-100" : "opacity-0"
+                  }`}
+                >
+                  <Image
+                    src="/mode/moon.png"
+                    alt=""
+                    fill
+                    aria-hidden="true"
+                    className="object-contain [filter:var(--moon-glow)] motion-safe:animate-sway"
+                  />
+                </div>
+
+                {/* Sun: bottom of wheel */}
+                <div
+                  className={`absolute inset-0 origin-[50%_250%] rotate-180 motion-safe:transition-opacity motion-safe:duration-500 ${
+                    mode === "light" ? "opacity-100" : "opacity-0"
+                  }`}
+                >
+                  <Image
+                    src="/mode/sun.png"
+                    alt=""
+                    fill
+                    aria-hidden="true"
+                    className="object-contain [filter:var(--sun-glow)] motion-safe:animate-sway"
+                  />
+                </div>
+              </div>
+            </button>
           </div>
 
-          {/* Dark/Light UX button */}
-          <button
-            className="absolute top-2 right-5 -z-10 sm:z-10 size-20 sm:size-28 motion-safe:duration-500 motion-safe:transition-[scale] hover:scale-105 focus-visible:scale-105 ease-out"
-            type="button"
-            onClick={() => setMode(mode === "dark" ? "light" : "dark")}
-            aria-label={
-              mode === "dark" ? "Switch to light mode" : "Switch to dark mode"
-            }
-          >
-            {/* Wheel: any angle, so it goes in style (Tailwind can't make a class per value) */}
-            <div
-              style={{ rotate: `${turns * -180}deg` }}
-              className="pointer-events-none absolute inset-0 origin-[50%_250%] motion-safe:transition-[rotate] motion-safe:duration-700 ease-in-out"
-            >
-              {/* Moon: top of wheel */}
-              <div
-                className={`absolute inset-0 motion-safe:transition-opacity motion-safe:duration-500 ${
-                  mode === "dark" ? "opacity-100" : "opacity-0"
-                }`}
-              >
-                <Image
-                  src="/mode/moon.png"
-                  alt=""
-                  fill
+          {/* Intro: text left, portrait right */}
+          <div className="relative z-20 grid items-center gap-8 px-6 py-6 md:grid-cols-2">
+            {/* LEFT */}
+            <div className="min-w-0">
+              <div className="relative">
+                <span
                   aria-hidden="true"
-                  className="object-contain [filter:var(--moon-glow)] motion-safe:animate-sway"
+                  className="border-[0.15rem] border-hero-shape-border-color motion-safe:animate-morph shape-hero absolute -left-6 -inset-y-4 -z-10 w-72 max-w-full bg-hero-shape"
                 />
+
+                <h1 className="motion-safe:animate-wipe w-fit !text-5xl text-header">
+                  Bryan Vazquez
+                </h1>
+                <p className="!text-3xl">
+                  I am a{" "}
+                  <RotatingTypewriter
+                    phrases={phrases}
+                    pause={1500}
+                    startDelay={2000}
+                  />
+                </p>
               </div>
 
-              {/* Sun: bottom of wheel */}
-              <div
-                className={`absolute inset-0 origin-[50%_250%] rotate-180 motion-safe:transition-opacity motion-safe:duration-500 ${
-                  mode === "light" ? "opacity-100" : "opacity-0"
-                }`}
-              >
-                <Image
-                  src="/mode/sun.png"
-                  alt=""
-                  fill
-                  aria-hidden="true"
-                  className="object-contain [filter:var(--sun-glow)] motion-safe:animate-sway"
-                />
-              </div>
-            </div>
-          </button>
-        </div>
-
-        {/* Intro: text left, portrait right */}
-        <div className="relative z-20 grid items-center gap-8 px-6 py-6 md:grid-cols-2">
-          {/* LEFT */}
-          <div className="min-w-0">
-            <div className="relative">
-              <span
-                aria-hidden="true"
-                className="border-[0.15rem] border-hero-shape-border-color motion-safe:animate-morph shape-hero absolute -left-6 -inset-y-4 -z-10 w-72 max-w-full bg-hero-shape"
-              />
-
-              <h1 className="motion-safe:animate-wipe w-fit !text-5xl text-header">
-                Bryan Vazquez
-              </h1>
-              <p className="!text-3xl">
-                I am a{" "}
-                <RotatingTypewriter
-                  phrases={phrases}
-                  pause={1500}
-                  startDelay={2000}
-                />
+              <p className="mt-10">
+                Building apps to solve{" "}
+                <span className="font-semibold">real problems</span>,
+                type-safety, accessibility friendly, and creating seamless
+                interfaces from complex problems.
               </p>
             </div>
 
-            <p className="mt-10">
-              Building apps to solve{" "}
-              <span className="font-semibold">real problems</span>, type-safety,
-              accessibility friendly, and creating seamless interfaces from
-              complex problems.
-            </p>
+            {/* RIGHT */}
+            <Image
+              src={Portrait}
+              alt="Portrait of Bryan Vazquez"
+              width={500}
+              height={500}
+              className="size-56 md:size-100 justify-self-center rounded-2xl object-cover"
+            />
           </div>
-
-          {/* RIGHT */}
-          <Image
-            src={Portrait}
-            alt="Portrait of Bryan Vazquez"
-            width={500}
-            height={500}
-            className="size-56 md:size-100 justify-self-center rounded-2xl object-cover"
-          />
         </div>
-      </div>
-    </header>
+      </header>
+    </>
   );
 }

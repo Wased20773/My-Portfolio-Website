@@ -30,6 +30,15 @@ export async function getFile(input: string, cwd: string) {
   return dir?.files.find((f) => f.name === input.slice(slash + 1));
 }
 
+// "about-me.md" → the file and the folder it's in, searching every folder
+export function findFile(fileName: string) {
+  for (const dir of dirs.values()) {
+    const file = dir.files.find((f) => f.name === fileName);
+    if (file) return { file, dirPath: dir.cwd };
+  }
+  return null;
+}
+
 // "proj" -> ["projects/"], "projects/per" -> ["projects/personal"], "../" -> everything one folder up
 export function completePath(word: string, cwd: string, foldersOnly = false) {
   const slash = word.lastIndexOf("/");

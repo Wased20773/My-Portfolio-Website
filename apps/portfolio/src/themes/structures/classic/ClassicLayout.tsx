@@ -1,5 +1,6 @@
 import Header from "./Header";
 import type { LayoutProps } from "../types";
+import QuickLinks from "./QuickLinks";
 import Terminal from "./Terminal";
 import OutputScreen from "./outputPanel/OutputScreen";
 import BackArrow from "@/themes/shared/icons/BackArrow";
@@ -9,8 +10,15 @@ export default function ClassicLayout({ terminal }: LayoutProps) {
     <div className="flex flex-1 flex-col">
       <Header />
 
-      <main className="bg-main-background border-t-[0.3rem] border-main-border-separator py-15">
-        <div className="relative z-10 max-w-[1200px] mx-auto rounded-lg py-5 m-1 border-[0.15rem] border-monitor-border bg-monitor shadow-monitor-glow">
+      <main className="bg-main-background border-t-[0.3rem] border-main-border-separator px-5 pt-5">
+        {/* quick nav links to terminal window */}
+        <QuickLinks
+          openQuickLink={terminal.openQuickLink}
+          busy={terminal.busy}
+        />
+
+        {/* Terminal window */}
+        <div className="relative z-10 max-w-[1200px] mx-auto rounded-lg py-5 mb-10 border-[0.15rem] border-monitor-border bg-monitor shadow-monitor-glow">
           <div className="mx-5 mb-2 flex items-center gap-2">
             {terminal.backTo && (
               <button

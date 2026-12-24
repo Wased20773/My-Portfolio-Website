@@ -1,6 +1,12 @@
 import { useState } from "react";
 import { FileNode, Output } from "@/data/type";
-import { completePath, getDirectory, getFile, resolvePath } from "./fs";
+import {
+  completePath,
+  findFile,
+  getDirectory,
+  getFile,
+  resolvePath,
+} from "./fs";
 import { commands, isCommand } from "./commands";
 import { useTheme } from "@/themes/ThemeProvider";
 // import { isThemeName } from "@/themes/themes";
@@ -306,6 +312,42 @@ export function useTerminal() {
     }
   }
 
+  // ---------- Quick links: open a file from anywhere, in either mode ----------
+  function openQuickLink(fileName: string) {
+    if (busy) return; // don't interrupt a script that's sending
+
+    const found = findFile(fileName);
+    if (!found) {
+      setOutput({
+        kind: "error",
+        message: `${fileName}: No such file or directory`,
+      });
+      return;
+    }
+
+    if (found.file._type === "script") {
+      if (running) return; // run() would take this as the script's next answer
+      if (!terminalMode) {
+        setScriptFromClick(true);
+        setTerminalMode(true);
+      }
+      run(`./${fileName}`);
+      return;
+    }
+
+    if (running) {
+      addLine("Cancelled.");
+      setRunning(null);
+    }
+    if (scriptFromClick) {
+      // The terminal was only open for that script, so go back to click mode
+      setScriptFromClick(false);
+      setTerminalMode(false);
+    }
+    setCWD(found.dirPath); // so the back button leads to the file's folder
+    setOutput({ kind: "file", file: found.file });
+  }
+
   return {
     cwd,
     output,
@@ -319,6 +361,7 @@ export function useTerminal() {
     toggleTerminalMode,
     openFolder,
     openFile,
+    openQuickLink,
     backTo,
     goBack,
   };

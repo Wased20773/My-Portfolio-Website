@@ -111,7 +111,7 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
             key={f._id}
             // --i: CSS Variable
             style={{ "--i": i } as React.CSSProperties}
-            className="motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] text-card-ink rounded-md bg-card px-2 py-1"
+            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] text-card-ink rounded-md bg-card px-2 py-1"
           >
             <FileName
               file={f}
@@ -125,7 +125,7 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
             key={f._id}
             // --i: CSS Variable
             style={{ "--i": i } as React.CSSProperties}
-            className="motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] flex flex-col justify-between text-card-ink rounded-md bg-card px-2 py-1"
+            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] flex flex-col justify-between text-card-ink rounded-md bg-card px-2 py-1"
           >
             <FileName
               file={f}
@@ -142,7 +142,7 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
           <li
             key={f._id} // --i: CSS Variable
             style={{ "--i": i } as React.CSSProperties}
-            className="motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] rounded-2xl bg-card-alt p-3"
+            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] rounded-2xl bg-card-alt p-3"
           >
             <FileName
               file={f}
@@ -168,7 +168,7 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
             key={f._id}
             // --i: CSS Variable
             style={{ "--i": i } as React.CSSProperties}
-            className="motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] text-card-ink rounded-md bg-card px-2 py-1"
+            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] text-card-ink rounded-md bg-card px-2 py-1"
           >
             <FileName
               file={f}
@@ -206,7 +206,7 @@ function FileName({
         <button
           type="button"
           onClick={() => nav.openFile(dirPath, file)}
-          className="outline-none after:absolute after:inset-0 after:rounded-[inherit]"
+          className="text-left outline-none after:absolute after:inset-0 after:rounded-[inherit]"
         >
           {file.name}
         </button>
