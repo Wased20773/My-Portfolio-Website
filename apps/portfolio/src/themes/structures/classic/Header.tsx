@@ -172,7 +172,7 @@ export default function Header() {
           </div>
 
           {/* Intro: text left, portrait right */}
-          <div className="relative z-20 grid items-center gap-8 px-6 py-6 md:grid-cols-2">
+          <div className="relative z-20 grid items-center gap-8 px-6 py-6 md:grid-cols-[1fr_auto]">
             {/* LEFT */}
             <div className="min-w-0">
               <div className="relative">
@@ -206,9 +206,7 @@ export default function Header() {
             <Image
               src={Portrait}
               alt="Portrait of Bryan Vazquez"
-              width={500}
-              height={500}
-              className="size-56 md:size-100 justify-self-center rounded-2xl object-cover"
+              className="size-72 sm:size-80 md:size-100 justify-self-center rounded-2xl object-cover"
             />
           </div>
         </div>

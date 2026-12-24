@@ -111,13 +111,13 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
             key={f._id}
             // --i: CSS Variable
             style={{ "--i": i } as React.CSSProperties}
-            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] text-card-ink rounded-md bg-card px-2 py-1"
+            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] rounded-md bg-card px-2 py-1"
           >
             <FileName
               file={f}
               dirPath={dir.cwd}
               nav={nav}
-              className="font-semibold"
+              className="font-semibold text-card-ink"
             />
           </li>
         ) : f._type === "project" ? (
@@ -125,13 +125,13 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
             key={f._id}
             // --i: CSS Variable
             style={{ "--i": i } as React.CSSProperties}
-            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] flex flex-col justify-between text-card-ink rounded-md bg-card px-2 py-1"
+            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] flex flex-col justify-between rounded-md bg-card px-2 py-1"
           >
             <FileName
               file={f}
               dirPath={dir.cwd}
               nav={nav}
-              className="font-semibold"
+              className="font-semibold text-card-ink"
             />
             {/* {f.tech && (
               <ul className="flex flex-wrap gap-2" aria-label="Tech stack"></ul>
@@ -148,7 +148,7 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
               file={f}
               dirPath={dir.cwd}
               nav={nav}
-              className="font-semibold"
+              className="font-semibold text-card-alt-ink"
             />
             {f.publishedAt && (
               <time dateTime={f.publishedAt} className="text-card-alt-faint">
@@ -168,13 +168,13 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
             key={f._id}
             // --i: CSS Variable
             style={{ "--i": i } as React.CSSProperties}
-            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] text-card-ink rounded-md bg-card px-2 py-1"
+            className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] rounded-md bg-card px-2 py-1"
           >
             <FileName
               file={f}
               dirPath={dir.cwd}
               nav={nav}
-              className="font-semibold"
+              className="font-semibold text-card-ink"
             />
           </li>
         ) : (

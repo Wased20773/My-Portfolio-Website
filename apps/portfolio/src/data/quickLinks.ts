@@ -6,6 +6,7 @@ export type QuickLink = {
 
 export const quickLinks: QuickLink[] = [
   { name: "About Me", fileName: "about-me.md" },
+  { name: "Contact Me", fileName: "contact.sh" },
   {
     name: "Business Platform App",
     fileName: "multi-tenant-business-platform-app.md",
@@ -16,5 +17,4 @@ export const quickLinks: QuickLink[] = [
     fileName: "freelance-web-developer-tacos-el-guero.md",
   },
   { name: "Latest Update", fileName: "clickable-interface.md" },
-  { name: "Contact Me", fileName: "contact.sh" },
 ];
