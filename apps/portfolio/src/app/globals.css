@@ -170,8 +170,12 @@
     var(--hero-shape-border-color) 50%,
     transparent
   ); /* translucent fill in the border's color */
+  --main-border-separator: oklch(26.2% 0.051 172.552);
 
-  /* --footer:  */
+  /* main */
+  --main-background: oklch(23% 0.035 55); /* night dirt: deep, damp brown */
+
+  --footer-background: oklch(32% 0.012 250);
 
   /* Chrome */
   --topbar: oklch(14.7% 0.004 49.25); /* stone-950: header social bar */
@@ -268,6 +272,13 @@
 
   /* Headers (--header / --header-muted follow --foreground) */
   --hero-shape-border-color: oklch(95.1% 0.026 236.824); /* sky-100 */
+  --main-border-separator: oklch(43.2% 0.095 166.913);
+
+  /* main */
+  --main-background: oklch(50% 0.075 55); /* day dirt: warm, sunlit brown */
+
+  /* footer */
+  --footer-background: oklch(66% 0.015 250);
 
   /* Chrome */
   --topbar: oklch(44.3% 0.11 240.79); /* sky-800 */
@@ -329,6 +340,9 @@
   --color-header-muted: var(--header-muted);
   --color-hero-shape: var(--hero-shape-color);
   --color-hero-shape-border-color: var(--hero-shape-border-color);
+  --color-main-border-separator: var(--main-border-separator);
+  --color-main-background: var(--main-background);
+  --color-footer-background: var(--footer-background);
 
   --color-topbar: var(--topbar);
   --color-topbar-ink: var(--topbar-ink);
@@ -428,6 +442,24 @@ body {
 }
 
 @property --hero-shape-border-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: transparent;
+}
+
+@property --main-border-separator {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: transparent;
+}
+
+@property --main-background {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: transparent;
+}
+
+@property --footer-background {
   syntax: "<color>";
   inherits: true;
   initial-value: transparent;
@@ -603,7 +635,8 @@ body {
       --highlight, --monitor, --monitor-border, --panel, --divider, --code,
       --code-ink, --chip, --chip-ink, --card, --card-ink, --card-muted,
       --card-alt, --card-alt-ink, --card-alt-faint, --card-alt-muted, --pill,
-      --pill-ink, --ink, --muted, --link, --danger;
+      --pill-ink, --ink, --muted, --link, --danger, --main-border-separator,
+      --main-background, --footer-background;
     transition-duration: 700ms; /* matches the sun/moon orbit */
     transition-timing-function: ease-in-out;
   }
