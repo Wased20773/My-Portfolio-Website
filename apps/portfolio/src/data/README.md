@@ -74,6 +74,7 @@ Its long but it gets the data I want in the formate I need so that I can render 
         body,
         coverImage,
         "name": slug.current + "." + extension,
+        subject,
         publishedAt,
         shortDescription,
         title

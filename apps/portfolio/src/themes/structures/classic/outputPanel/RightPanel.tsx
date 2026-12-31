@@ -144,21 +144,30 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
             style={{ "--i": i } as React.CSSProperties}
             className="relative motion-safe:animate-slide-in-left motion-safe:[animation-delay:calc(var(--i)*var(--stagger))] rounded-2xl bg-card-alt p-3"
           >
-            <FileName
-              file={f}
-              dirPath={dir.cwd}
-              nav={nav}
-              className="font-semibold text-card-alt-ink"
-            />
-            {f.publishedAt && (
-              <time dateTime={f.publishedAt} className="text-card-alt-faint">
-                {formatDate(f.publishedAt, {
-                  month: "long",
-                  day: "numeric",
-                  year: "numeric",
-                })}
-              </time>
-            )}
+            <div className="flex justify-between gap-3">
+              <div className="min-w-0">
+                <FileName
+                  file={f}
+                  dirPath={dir.cwd}
+                  nav={nav}
+                  className="font-semibold text-card-alt-ink"
+                />
+                {f.publishedAt && (
+                  <time
+                    dateTime={f.publishedAt}
+                    className="text-card-alt-faint"
+                  >
+                    {formatDate(f.publishedAt, {
+                      month: "long",
+                      day: "numeric",
+                      year: "numeric",
+                    })}
+                  </time>
+                )}
+              </div>
+              <Subject text={f.subject} />
+            </div>
+
             <p className="text-card-alt-muted line-clamp-5 mt-5">
               {f.shortDescription}
             </p>
@@ -183,6 +192,15 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
         ),
       )}
     </ul>
+  );
+}
+
+// A post's subject in a circle, used by both ls and cat
+function Subject({ text }: { text: string }) {
+  return (
+    <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-card-alt-subject font-mono text-xs text-card-alt-ink">
+      {text}
+    </span>
   );
 }
 
@@ -280,16 +298,21 @@ function FileView({ file }: { file: FileNode }) {
     case "post":
       return (
         <article className="motion-safe:animate-fade-in-content">
-          <h2 className="text-ink">{file.title}</h2>
-          {file.publishedAt && (
-            <time dateTime={file.publishedAt} className="text-muted">
-              {formatDate(file.publishedAt, {
-                month: "long",
-                day: "numeric",
-                year: "numeric",
-              })}
-            </time>
-          )}
+          <div className="flex justify-between gap-3">
+            <div className="min-w-0">
+              <h2 className="text-ink">{file.title}</h2>
+              {file.publishedAt && (
+                <time dateTime={file.publishedAt} className="text-muted">
+                  {formatDate(file.publishedAt, {
+                    month: "long",
+                    day: "numeric",
+                    year: "numeric",
+                  })}
+                </time>
+              )}
+            </div>
+            <Subject text={file.subject} />
+          </div>
           {file.shortDescription && (
             <p className="italic text-ink font-semibold mb-5">
               {file.shortDescription}

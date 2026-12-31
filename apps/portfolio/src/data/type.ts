@@ -80,6 +80,7 @@ export type Post = {
   _type: "post";
   name: string;
   title: string;
+  subject: string;
   publishedAt: string | null;
   shortDescription: string | null;
   body: ContentBlock[] | null;

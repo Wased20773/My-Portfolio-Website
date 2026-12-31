@@ -3,7 +3,7 @@ import RotatingTypewriter, {
 } from "@/themes/shared/RotatingTypewriter";
 import { useTheme } from "@/themes/ThemeProvider";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
-import { MdOutlineEmail } from "react-icons/md";
+import CopyEmail from "./CopyEmail";
 import Image from "next/image";
 import { useState } from "react";
 import Portrait from "../../../../public/personal/portrait.jpg";
@@ -85,14 +85,8 @@ export default function Header() {
             </a>
           </li>
 
-          {/* TODO: Change to button when contact-me content has been created */}
           <li>
-            <a className="flex gap-2" href="#">
-              <MdOutlineEmail size={24} className="text-accent" />
-              <span className="hidden sm:block text-topbar-ink">
-                Bvazquez1745<span className="text-accent">@</span>gmail.com
-              </span>
-            </a>
+            <CopyEmail />
           </li>
         </ul>
       </nav>
@@ -184,7 +178,7 @@ export default function Header() {
                 <h1 className="motion-safe:animate-wipe w-fit !text-5xl text-header">
                   Bryan Vazquez
                 </h1>
-                <p className="!text-3xl">
+                <p className="!text-2xl lg:!text-3xl">
                   I am a{" "}
                   <RotatingTypewriter
                     phrases={phrases}

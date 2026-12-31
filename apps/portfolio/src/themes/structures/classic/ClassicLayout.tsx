@@ -4,6 +4,8 @@ import QuickLinks from "./QuickLinks";
 import Terminal from "./Terminal";
 import OutputScreen from "./outputPanel/OutputScreen";
 import BackArrow from "@/themes/shared/icons/BackArrow";
+import PandaLogo from "@/app/my-panda-logo.png";
+import Image from "next/image";
 
 export default function ClassicLayout({ terminal }: LayoutProps) {
   return (
@@ -60,7 +62,16 @@ export default function ClassicLayout({ terminal }: LayoutProps) {
           />
         </div>
       </main>
-      {/* <footer>this is the footer</footer> */}
+      <footer className="flex flex-col items-center gap-10 bg-linear-to-b from-footer to-transparent border-t-[0.15rem] border-footer-border mt-auto py-6 text-sm">
+        <Image
+          src={PandaLogo}
+          alt="A panda shaking its arms near two bamboo sticks"
+          width={200}
+          height={200}
+          aria-hidden="true"
+        />
+        Crafted by Bryan Vazquez
+      </footer>
     </div>
   );
 }

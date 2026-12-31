@@ -3,6 +3,196 @@
     "cwd": "~/newsletter/",
     "files": [
       {
+        "_id": "3ca796e4-ba22-4c0c-a0b9-7ade27bd2ff7",
+        "_type": "post",
+        "body": [
+          {
+            "_key": "2d35de394b03",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "0137ea6250b7",
+                "_type": "span",
+                "marks": [],
+                "text": "I have been finding ways to make my portfolio page look more “pretty” and those ways have made me take a more illustrative approach. I realized I was being too different and having just a heading and a terminal to prove creativity isn’t usually enough. \n\nHere’s what I changed:"
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "f9adb28657c8",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "0137ea6250b7",
+                "_type": "span",
+                "marks": [],
+                "text": "Top bar sticks"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "92606115f561",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "78f4eb55f06a",
+                "_type": "span",
+                "marks": [],
+                "text": "Clicking my email copies it"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "2b4da9f95e30",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "baf05b440d71",
+                "_type": "span",
+                "marks": [],
+                "text": "Added more stars to the sky"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "91c372dd4c14",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "92ac72f08e02",
+                "_type": "span",
+                "marks": [],
+                "text": "Tapping the moon/sun is now possible with mobile (removed theme toggle)"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "9656399f9d7c",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "7be3458aa2ad",
+                "_type": "span",
+                "marks": [],
+                "text": "My welcome includes my portrait"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "1d2d097402c6",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "f033a8f9948a",
+                "_type": "span",
+                "marks": [],
+                "text": "A row of quick links to the important stuff"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "bf97cc76b95f",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "1ab625d33a68",
+                "_type": "span",
+                "marks": [],
+                "text": "Post now include a subject for easier filtering"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "589507cad0a9",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "d63839829001",
+                "_type": "span",
+                "marks": [],
+                "text": "Added my logo (a panda) to the tab icon"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "e92616292de6",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "7da8258b0127",
+                "_type": "span",
+                "marks": [],
+                "text": "Added a footer with a more full version of my logo"
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "55b9d76fadda",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "7da8258b0127",
+                "_type": "span",
+                "marks": [],
+                "text": "\nMy plans going forward? I am going to utilize features like I promised. Ive put enough time on UI so I plan to work on more UX features that make my portfolio feel fun and interactive. I also plan to put in my game development projects on here after going through them again to post them on here :). \n\nHappy holidays and happy new year :))))"
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "coverImage": {
+          "_type": "image",
+          "asset": {
+            "_ref": "image-ac1cab1db3a69bf5d08c1c986ef8207862fb86f2-600x600-png",
+            "_type": "reference"
+          }
+        },
+        "name": "ui-structure-change.md",
+        "publishedAt": "2026-12-31T02:04:00.000Z",
+        "shortDescription": "Some UI changes because i was starting to dislike it :)",
+        "subject": "UI",
+        "title": "UI Structure Change"
+      },
+      {
         "_id": "e34e39d2-e632-4e1d-bd44-600abd3045c2",
         "_type": "post",
         "body": [
@@ -25,6 +215,7 @@
         "name": "clickable-interface.md",
         "publishedAt": "2026-11-10T01:04:11.911Z",
         "shortDescription": "Navigate using your clicks!",
+        "subject": "UX",
         "title": "Clickable Interface"
       },
       {
@@ -44,7 +235,9 @@
               {
                 "_key": "f3b9b165d877",
                 "_type": "span",
-                "marks": ["8d0c0ec993f7"],
+                "marks": [
+                  "8d0c0ec993f7"
+                ],
                 "text": "https://wased20773.github.io/My-Website/"
               },
               {
@@ -68,6 +261,7 @@
         "name": "launch-day.md",
         "publishedAt": "2026-11-06T21:36:39.334Z",
         "shortDescription": "My portfolio website that I designed and created from the ground up. Featuring a custom made terminal with custom commands with more to come in the near future!",
+        "subject": "Info",
         "title": "Launch Day"
       }
     ],
@@ -173,7 +367,9 @@
               {
                 "_key": "a731ae921b63",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Shared Business Platform"
               }
             ],
@@ -221,7 +417,9 @@
               {
                 "_key": "c00e617ca49b",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Custom Client Websites"
               }
             ],
@@ -285,7 +483,9 @@
               {
                 "_key": "2ee26ab46a58",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Shared PostgreSQL Database"
               }
             ],
@@ -1167,7 +1367,9 @@
               {
                 "_key": "ecdf18209b9e",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Owner"
               }
             ],
@@ -1247,7 +1449,9 @@
               {
                 "_key": "569d76b07253",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Admin"
               }
             ],
@@ -1295,7 +1499,9 @@
               {
                 "_key": "2fbe8cbc678c",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Staff"
               }
             ],
@@ -1343,7 +1549,9 @@
               {
                 "_key": "ec4b5603b781",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Developer"
               }
             ],
@@ -1979,7 +2187,9 @@
               {
                 "_key": "1f45a950a5ba",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Location A"
               }
             ],
@@ -4305,7 +4515,9 @@
               {
                 "_key": "68640a30ebe9",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Next.js"
               }
             ],
@@ -4353,7 +4565,9 @@
               {
                 "_key": "d39d7acaf6ff",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "React"
               }
             ],
@@ -4385,7 +4599,9 @@
               {
                 "_key": "3e9edd6a7e4f",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "TypeScript"
               }
             ],
@@ -4417,7 +4633,9 @@
               {
                 "_key": "6476893f5e0c",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "TailwindCSS"
               }
             ],
@@ -4449,7 +4667,9 @@
               {
                 "_key": "f8e6682da82e",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "PostgreSQL"
               }
             ],
@@ -4481,7 +4701,9 @@
               {
                 "_key": "8bec84d9692d",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Prisma"
               }
             ],
@@ -4513,7 +4735,9 @@
               {
                 "_key": "57fbcd802885",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Auth.js"
               }
             ],
@@ -4545,7 +4769,9 @@
               {
                 "_key": "249dfc03965a",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Zod"
               }
             ],
@@ -4577,7 +4803,9 @@
               {
                 "_key": "f8fd634a7476",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "React Hook Form"
               }
             ],
@@ -4609,7 +4837,9 @@
               {
                 "_key": "fc78453dfc4b",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Axios"
               }
             ],
@@ -4641,7 +4871,9 @@
               {
                 "_key": "3d4c71a56be3",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Amazon S3"
               }
             ],
@@ -4673,7 +4905,9 @@
               {
                 "_key": "2c81e1fa32f9",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Sharp"
               }
             ],
@@ -4705,7 +4939,9 @@
               {
                 "_key": "cdf5504d2991",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Jest"
               }
             ],
@@ -4737,7 +4973,9 @@
               {
                 "_key": "564193d1bfdd",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "React Testing Library"
               }
             ],
@@ -5411,7 +5649,9 @@
               {
                 "_key": "e04b8778cf9a",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Amazon S3"
               }
             ],
@@ -5459,7 +5699,9 @@
               {
                 "_key": "d29c0503b9d4",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Amazon CloudFront"
               }
             ],
@@ -5644,7 +5886,9 @@
               {
                 "_key": "ba182a5233ec",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Course Info"
               }
             ],
@@ -5676,7 +5920,9 @@
               {
                 "_key": "57dcdd12b8b7",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Course Description"
               }
             ],
@@ -5708,7 +5954,9 @@
               {
                 "_key": "ecea7ccae7a1",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Assessment Alignment"
               }
             ],
@@ -5740,7 +5988,9 @@
               {
                 "_key": "d4f1f913001f",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Assessment Refinement"
               }
             ],
@@ -5772,7 +6022,9 @@
               {
                 "_key": "7b6eb4501b42",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Course Materials"
               }
             ],
@@ -5804,7 +6056,9 @@
               {
                 "_key": "15fd3b1822ae",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Course Policies"
               }
             ],
@@ -6585,7 +6839,9 @@
               {
                 "_key": "2793b5862064",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "WARNING:"
               },
               {
@@ -6607,7 +6863,9 @@
               {
                 "_key": "ceb263db90e6",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "WARNING:"
               },
               {
@@ -6645,7 +6903,9 @@
               {
                 "_key": "e6e8a32ddc7f",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Run this mode with the following command:"
               }
             ],
@@ -6677,7 +6937,9 @@
               {
                 "_key": "4b8cc11ab9f0",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "You will also need to run the backend server, run the following command in a separate terminal window:"
               }
             ],
@@ -6757,7 +7019,9 @@
               {
                 "_key": "889a4e9cb674",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Run this mode with the following command:"
               }
             ],
@@ -7013,7 +7277,9 @@
               {
                 "_key": "5a5abfd5749d",
                 "_type": "span",
-                "marks": ["94f851cb2663"],
+                "marks": [
+                  "94f851cb2663"
+                ],
                 "text": "src/data/mockProducts.ts"
               }
             ],
@@ -7035,7 +7301,9 @@
               {
                 "_key": "bc8ffd3f18a6",
                 "_type": "span",
-                "marks": ["0161d528acd1"],
+                "marks": [
+                  "0161d528acd1"
+                ],
                 "text": "src/data/mockDatabase.ts"
               }
             ],
@@ -7077,7 +7345,9 @@
               {
                 "_key": "2b0dfce05e46",
                 "_type": "span",
-                "marks": ["f1a28ad68db3"],
+                "marks": [
+                  "f1a28ad68db3"
+                ],
                 "text": "src/utils/utterances.ts"
               }
             ],
@@ -7097,7 +7367,9 @@
               {
                 "_key": "255a2f955976",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "searchFoodUtterances"
               }
             ],
@@ -7113,7 +7385,9 @@
               {
                 "_key": "0b222e0cfaeb",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"search for <productName>\""
               }
             ],
@@ -7129,7 +7403,9 @@
               {
                 "_key": "6d09526751fa",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"look for <productName>\""
               }
             ],
@@ -7145,7 +7421,9 @@
               {
                 "_key": "d62f48e1bf1a",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"get information for <productName>\""
               }
             ],
@@ -7161,7 +7439,9 @@
               {
                 "_key": "030677cf1ed1",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"give me <productName>\""
               }
             ],
@@ -7177,7 +7457,9 @@
               {
                 "_key": "c0decea6eee3",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "productNutritionUtterances"
               }
             ],
@@ -7193,7 +7475,9 @@
               {
                 "_key": "96c3bbf52177",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"how much <nutrient> does <productName> have\""
               }
             ],
@@ -7209,7 +7493,9 @@
               {
                 "_key": "e3ff4e63b935",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"what is the <nutrient> in <productName>\""
               }
             ],
@@ -7225,7 +7511,9 @@
               {
                 "_key": "43562a2fb89b",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"tell me how much <nutrient> is in <productName>\""
               }
             ],
@@ -7241,7 +7529,9 @@
               {
                 "_key": "3874b8533764",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"read the <nutrient> in <productName>\""
               }
             ],
@@ -7257,7 +7547,9 @@
               {
                 "_key": "caa3da30d647",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "compareProductUtterances"
               }
             ],
@@ -7273,7 +7565,9 @@
               {
                 "_key": "8fbbe0ac3e67",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"compare <productName> with <secondProductName>\""
               }
             ],
@@ -7289,7 +7583,9 @@
               {
                 "_key": "6d27a59df594",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"what is the difference between <productName> and <secondProductName>\""
               }
             ],
@@ -7305,7 +7601,9 @@
               {
                 "_key": "1f7f6ab7fb91",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"show me a comparison of <productName> and <secondProductName>\""
               }
             ],
@@ -7321,7 +7619,9 @@
               {
                 "_key": "19467084f6d2",
                 "_type": "span",
-                "marks": ["em"],
+                "marks": [
+                  "em"
+                ],
                 "text": "\"compare nutrition of <productName> and <secondProductName>\""
               }
             ],
@@ -7441,7 +7741,9 @@
               {
                 "_key": "d707ddf65aac",
                 "_type": "span",
-                "marks": ["5e4233850038"],
+                "marks": [
+                  "5e4233850038"
+                ],
                 "text": "https://videogame-dashboard.vercel.app/"
               },
               {
@@ -7467,7 +7769,9 @@
               {
                 "_key": "60695625783e",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Frontend"
               }
             ],
@@ -7531,7 +7835,9 @@
               {
                 "_key": "bac500673964",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Backend"
               }
             ],
@@ -7797,7 +8103,9 @@
               {
                 "_key": "32179bae704a",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Steam API"
               }
             ],
@@ -7845,7 +8153,9 @@
               {
                 "_key": "7caef5d7c2cf",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "IGDB API"
               }
             ],
@@ -8243,7 +8553,9 @@
               {
                 "_key": "605b411c8664",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Vercel"
               }
             ],
@@ -8291,7 +8603,9 @@
               {
                 "_key": "a8686b35ae45",
                 "_type": "span",
-                "marks": ["strong"],
+                "marks": [
+                  "strong"
+                ],
                 "text": "Render"
               }
             ],

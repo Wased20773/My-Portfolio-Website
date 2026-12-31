@@ -16,5 +16,5 @@ export const quickLinks: QuickLink[] = [
     name: "Freelance work",
     fileName: "freelance-web-developer-tacos-el-guero.md",
   },
-  { name: "Latest Update", fileName: "clickable-interface.md" },
+  { name: "Latest Update", fileName: "ui-structure-change.md" },
 ];
