@@ -10,7 +10,7 @@ export default function ClassicLayout({ terminal }: LayoutProps) {
     <div className="flex flex-1 flex-col">
       <Header />
 
-      <main className="bg-main-background border-t-[0.3rem] border-main-border-separator px-5 pt-5">
+      <main className="px-5 pt-5">
         {/* quick nav links to terminal window */}
         <QuickLinks
           openQuickLink={terminal.openQuickLink}
@@ -60,9 +60,7 @@ export default function ClassicLayout({ terminal }: LayoutProps) {
           />
         </div>
       </main>
-      <footer className="grow min-h-24 bg-footer-background">
-        this is the footer
-      </footer>
+      {/* <footer>this is the footer</footer> */}
     </div>
   );
 }

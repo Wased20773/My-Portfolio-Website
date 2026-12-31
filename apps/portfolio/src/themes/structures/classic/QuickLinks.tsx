@@ -8,7 +8,7 @@ type QuickLinksProps = {
 export default function QuickLinks({ openQuickLink, busy }: QuickLinksProps) {
   return (
     <>
-      <h2 className="text-center font-semibold text-card-alt-ink">
+      <h2 className="text-center font-semibold">
         Some Quick Links
       </h2>
 

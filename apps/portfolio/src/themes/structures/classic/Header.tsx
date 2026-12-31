@@ -206,6 +206,8 @@ export default function Header() {
             <Image
               src={Portrait}
               alt="Portrait of Bryan Vazquez"
+              width={500}
+              height={500}
               className="size-72 sm:size-80 md:size-100 justify-self-center rounded-2xl object-cover"
             />
           </div>
