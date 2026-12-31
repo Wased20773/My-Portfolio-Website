@@ -165,7 +165,10 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
                   </time>
                 )}
               </div>
-              <Subject text={f.subject} />
+              <Subject
+                text={f.subject}
+                className="bg-card-alt-subject text-card-alt-ink"
+              />
             </div>
 
             <p className="text-card-alt-muted line-clamp-5 mt-5">
@@ -195,10 +198,13 @@ function Listing({ dir, nav }: { dir: Directory; nav: Nav }) {
   );
 }
 
-// A post's subject in a circle, used by both ls and cat
-function Subject({ text }: { text: string }) {
+// A post's subject in a circle, used by both ls and cat.
+// className = its colors, since each one sits on a different background
+function Subject({ text, className }: { text: string; className: string }) {
   return (
-    <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-card-alt-subject font-mono text-xs text-card-alt-ink">
+    <span
+      className={`flex size-12 shrink-0 items-center justify-center rounded-full font-mono text-xs ${className}`}
+    >
       {text}
     </span>
   );
@@ -311,7 +317,10 @@ function FileView({ file }: { file: FileNode }) {
                 </time>
               )}
             </div>
-            <Subject text={file.subject} />
+            <Subject
+              text={file.subject}
+              className="bg-card text-card-ink"
+            />
           </div>
           {file.shortDescription && (
             <p className="italic text-ink font-semibold mb-5">
